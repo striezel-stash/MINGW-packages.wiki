@@ -1,5 +1,7 @@
 This page will document progress of the packages for [passagemath](https://github.com/passagemath/passagemath) in MSYS2.
 
+_It is a work in progress and by no means complete._
+
 ## named after a basic mathematical structure
 
 * [x] [![passagemath-combinat](https://img.shields.io/pypi/v/passagemath-combinat.svg?label=passagemath-combinat)](https://pypi.python.org/pypi/passagemath-combinat): [mingw-w64-python-passagemath-combinat](https://packages.msys2.org/base/mingw-w64-python-passagemath-combinat), [#26491](https://github.com/msys2/MINGW-packages/pull/26491)
